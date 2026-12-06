@@ -1,0 +1,49 @@
+umask
+------
+
+The user file creation mode mask (umask) is use to determine the file permission for newly
+created files. It can be used to control the default file permission for new files.
+
+umask value for root user -022
+
+umask value for Normal user -002
+
+full permission for file =666
+full permission for directory-777
+
+
+calculate default permission
+
+full permission - umask = default permission
+
+
+
+To chage umask value for individual user we need to put entry on .bash_profile
+
+umask 222
+
+To chage umask value for all users we need to modify value in /etc/profile
+
+To change the default ownership of a file/directory
+=====================================================
+To change both
+===============
+#chown <owner>:<group> <files/directory>
+
+#chown -R <owner>:<group> <files/directory>
+
+#chown <owner>: <files/directory>
+
+
+owner only
+------------
+#chown <owner> <files/directory>
+
+only group
+-----------
+#chown :<group> <files/directory>
+#chgrp <group> <files/directory>
+
+chmod - command to set permission to files/directoreis
+chown - command to change owner and group name of files/directories
+chgrp - command to change group name files/directories
